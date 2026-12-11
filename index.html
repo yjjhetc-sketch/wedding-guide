@@ -61,6 +61,7 @@
   * { box-sizing: border-box; }
   html, body {
     margin: 0; padding: 0;
+    word-break: keep-all;
     background: var(--bg);
     color: var(--text);
     font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', system-ui, sans-serif;
@@ -245,8 +246,7 @@
     transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   }
   .tab .n {
-    font-size: 11px; font-weight: 700; opacity: 0.72;
-    margin-left: 3px;
+    font-size: 11px; font-weight: 700; opacity: 0.7;
   }
   .tab:hover { border-color: var(--accent); color: var(--accent-dark); }
   .tab[aria-selected="true"] {
@@ -463,10 +463,10 @@
     </div>
     <div class="tabs" id="tabs" role="tablist" aria-label="카테고리">
       <button class="tab" role="tab" data-tab="all" aria-selected="true">전체 48</button>
-      <button class="tab" role="tab" data-tab="tips" aria-selected="false">결혼준비 01~06<span class="n">6</span></button>
-      <button class="tab" role="tab" data-tab="서울" aria-selected="false">서울<span class="n">12</span></button>
-      <button class="tab" role="tab" data-tab="경기·인천" aria-selected="false">경기·인천<span class="n">19</span></button>
-      <button class="tab" role="tab" data-tab="지방" aria-selected="false">지방<span class="n">11</span></button>
+      <button class="tab" role="tab" data-tab="tips" aria-selected="false">결혼준비 01~06</button>
+      <button class="tab" role="tab" data-tab="서울" aria-selected="false">서울 <span class="n">12</span></button>
+      <button class="tab" role="tab" data-tab="경기·인천" aria-selected="false">경기·인천 <span class="n">19</span></button>
+      <button class="tab" role="tab" data-tab="지방" aria-selected="false">지방 <span class="n">11</span></button>
     </div>
   </div>
 
